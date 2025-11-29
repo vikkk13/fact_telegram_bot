@@ -1,0 +1,33 @@
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+*.pyo
+
+# --- Virtual environment ---
+venv/
+env/
+.venv/
+
+# --- Sensitive files ---
+config.py
+.env
+used.txt
+users.txt
+
+# --- Logs ---
+*.log
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+
+# --- IDE: PyCharm ---
+.idea/
+*.iml
+
+# --- Compiled / temporary ---
+*.tmp
+*.bak
+
+# --- OS generated ---
+desktop.ini
